@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+data/*.jsonl
+data/*.npy
+data/*.pkl
+data/stats.json

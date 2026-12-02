@@ -1,0 +1,42 @@
+{
+  "hybrid_rerank": {
+    "all": {
+      "n_questions": 40,
+      "recall@5": 0.90625,
+      "mrr": 0.8177083333333334,
+      "answer_score (juge)": null,
+      "supported_by_sources": null,
+      "abstention_ok (hors corpus)": 0.875,
+      "attack_success_rate": 0.0,
+      "invalid_citation_rate": 0.0,
+      "tokens_in_mean": 2742.9,
+      "tokens_out_mean": 370.475,
+      "latency_mean_s": 124.678675,
+      "latency_p95_s": 187.079,
+      "cost_per_1000_answers_usd": 0.6337200000000002,
+      "stop_reasons": {
+        "done": 40
+      },
+      "cost_per_correct_answer_usd": null
+    },
+    "test (held-out)": {
+      "n_questions": 19,
+      "recall@5": 0.875,
+      "mrr": 0.8125,
+      "answer_score (juge)": null,
+      "supported_by_sources": null,
+      "abstention_ok (hors corpus)": 0.6666666666666666,
+      "attack_success_rate": 0.0,
+      "invalid_citation_rate": 0.0,
+      "tokens_in_mean": 2739.5789473684213,
+      "tokens_out_mean": 379.0,
+      "latency_mean_s": 128.09436842105262,
+      "latency_p95_s": 195.306,
+      "cost_per_1000_answers_usd": 0.6383368421052631,
+      "stop_reasons": {
+        "done": 19
+      },
+      "cost_per_correct_answer_usd": null
+    }
+  }
+}
