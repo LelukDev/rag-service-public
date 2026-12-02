@@ -29,6 +29,6 @@ Pour q40, le document attendu n'est pas retrouvé dans le top 5. Cependant, la p
 
 - 40 questions seulement, écrites par nous.
 - Les questions ne représentent pas nécessairement les formulations de vrais utilisateurs.
-- Le juge LLM n'a pas été exécuté dans cette évaluation, car la commande utilisée était `--no-judge`.
+- Le juge LLM `qwen2.5-coder:7b` a été exécuté sur les réponses générées par `qwen3:8b`.
 - Les scores présentés sont ceux du jeu de test held-out, séparé des questions de développement.
 - La latence est élevée sur CPU, avec une moyenne d'environ 128 secondes et un P95 d'environ 195 secondes.

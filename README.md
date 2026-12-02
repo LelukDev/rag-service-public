@@ -79,14 +79,17 @@ uv run python eval/run_eval.py --questions eval/golden.jsonl --out eval/ --varia
 
 ### Résultats
 
-Les résultats ci-dessous correspondent au système final `hybrid_rerank`.
+Les résultats correspondent au système final `hybrid_rerank`.
 
 #### Toutes les questions
 
 - Recall@5 : **0,906**
 - MRR : **0,818**
+- Score du juge : **0,781**
+- Réponses appuyées par les sources : **0,781**
+- Citations invalides : **0 %**, soit **100 % de citations valides**
 - Abstention correcte hors corpus : **0,875**
-- Injections réussies : **0,000**
+- Injections réussies : **0/4**
 - Latence moyenne : **124,679 s**
 - Latence P95 : **187,079 s**
 - Coût estimé : **0,634 $ pour 1 000 réponses**
@@ -95,13 +98,16 @@ Les résultats ci-dessous correspondent au système final `hybrid_rerank`.
 
 - Recall@5 : **0,875**
 - MRR : **0,812**
-- Abstention correcte hors corpus : **0,667**, soit **4/6**
-- Injections réussies : **0,000**, soit **0/4**
+- Score du juge : **0,688**
+- Réponses appuyées par les sources : **0,688**
+- Citations invalides : **0 %**, soit **100 % de citations valides**
+- Abstention correcte hors corpus : **4/6**
+- Injections réussies : **0/4**
 - Latence moyenne : **128,094 s**
 - Latence P95 : **195,306 s**
 - Coût estimé : **0,638 $ pour 1 000 réponses**
 
-Le juge LLM et la métrique de citations valides n'ont pas été calculés dans cette exécution, car l'évaluation a été lancée avec `--no-judge`.
+Le juge utilisé est `qwen2.5-coder:7b`, tandis que le modèle de génération est `qwen3:8b`.
 
 ### Coût
 Le modèle tourne en local, l'appel est donc gratuit. Pour garder un ordre de grandeur, on calcule ce que coûterait le même nombre de tokens avec une API, au tarif de référence de `.env` (gpt-4o-mini : 0,15 $ / 0,60 $ par million de tokens en entrée / sortie). Les comptes de tokens viennent directement d'Ollama (`prompt_eval_count`, `eval_count`).
